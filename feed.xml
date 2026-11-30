@@ -2647,5 +2647,14 @@
       <itunes:duration>04:48:08</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>הכל בהשגחה</title>
+      <description>הכל בהשגחה</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-yitzchakcohen/%D7%94%D7%9B%D7%9C%20%D7%91%D7%94%D7%A9%D7%92%D7%97%D7%94.mp3" length="154550300" type="audio/mpeg"/>
+      <guid isPermaLink="false">הכל בהשגחה.mp3</guid>
+      <pubDate>Mon, 30 Nov 2026 01:08:46 -0000</pubDate>
+      <itunes:duration>02:45:52</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
