@@ -2656,5 +2656,14 @@
       <itunes:duration>02:45:52</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
+    <item>
+      <title>אור הסביבון</title>
+      <description>אור הסביבון</description>
+      <enclosure url="https://op3.dev/e/https://archive.org/download/rab-yitzchakcohen/%D7%90%D7%95%D7%A8%20%D7%94%D7%A1%D7%91%D7%99%D7%91%D7%95%D7%9F.mp3" length="106372076" type="audio/mpeg"/>
+      <guid isPermaLink="false">אור הסביבון.mp3</guid>
+      <pubDate>Sat, 05 Dec 2026 09:57:58 -0000</pubDate>
+      <itunes:duration>01:48:49</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
 </channel>
 </rss>
